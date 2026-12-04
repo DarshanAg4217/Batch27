@@ -1,4 +1,4 @@
-myami = "id_rsa"
+
 project_name = "mars"
 
 
