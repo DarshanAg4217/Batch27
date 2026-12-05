@@ -1,5 +1,5 @@
 provider "aws" {
-  region = "us-east-2a"
+  region = "us-east-2"
 }
 
 resource "aws_instance" "ec2-practice" {

@@ -23,7 +23,12 @@ variable "project_name" {
     description = "project name for tagging resources"   
 }
 
-variable region {
+variable "region" {
     default = "eu-north-1"
     description = "region for aws provider"   
+}
+
+variable "region_1" {
+    default = "eu-east-2"
+    description = "optional regions "
 }
