@@ -4,8 +4,5 @@ terraform {
         key = "terraform.tfstate"
         region = "us-east-2"
 
-         tags = {
-            Enviroment = "dev"
-        }
     }
 }
