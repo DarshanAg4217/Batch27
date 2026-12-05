@@ -1,6 +1,6 @@
 
 resource "aws_s3_bucket" "mybucket" {
-  bucket = "terraform-practice-bucket18"
+  bucket = var.bucket_name
 
   tags = {
     Name = "My terraform bucket"
