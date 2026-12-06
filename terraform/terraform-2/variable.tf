@@ -41,3 +41,8 @@ variable "bucket_region" {
     description = "Region for the S3 bucket"
 }
 
+
+variable "project_name" {
+    default = "myproject"
+    description = "Project name for tagging resources"
+}

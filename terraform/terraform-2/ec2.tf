@@ -1,6 +1,4 @@
-provider "aws" {
-  region = var.aws_region
-}
+
 
 resource "aws_instance" "ec2-practice" {
   ami = var.ami_id
