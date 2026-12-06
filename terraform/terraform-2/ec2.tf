@@ -3,7 +3,7 @@ resource "aws_instance" "ec2-practice" {
   ami = var.ami_id
   instance_type = var.instance_type
   key_name = var.key_name
-  vpc_security_group_ids = var.security_group_id_myvpc
+  vpc_security_group_ids = [aws_security_group.allow_ssh.id]
   subnet_id = aws_subnet.public.id
   associate_public_ip_address = true
 }

@@ -24,11 +24,8 @@ variable "security_group_id" {
     description = "Security group ID for the EC2 instance"
 }
 
-variable "security_group_id_myvpc" {
-    default = [aws_security_group.allow_ssh.id]
-    description = "Security group ID for the EC2 instance in my VPC"
 
-}
+
 
 # Bucket related variables
 
