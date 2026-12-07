@@ -21,8 +21,13 @@
   hosts : all
   vars :
     my_ans : "Im Good."
-  vars_files :
-    - var.txt
+  # vars_files :
+  #   - var.txt
+
+  vars_prompt :
+    - name : "my_ans"
+      prompt : "How have you been?"
+      
   tasks :
     - name : my first task
       debug : 
