@@ -22,7 +22,7 @@
   vars :
     my_ans : "Im Good."
   vars_files :
-    - vars.yaml
+    - var.txt
   tasks :
     - name : my first task
       debug : 
