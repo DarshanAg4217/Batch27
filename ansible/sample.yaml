@@ -1,0 +1,28 @@
+# human readable 
+# easy to understand
+# easy to write
+# key=value pair data
+# mostly scripting language
+
+# name : Darshan
+# data types : 
+#   int = 1
+#   boolean = true or false 
+#   string = "darshan"
+#   char = 'd'
+#   list - [1, 2, 3]
+#   list :
+#     - item1
+#     - item2
+#     - item3
+
+
+- name : my first playbook
+  hosts : all
+  tasks :
+    - name : my first task
+      debug : 
+        msg : "hello I'm Ansible"
+    - name : my second task
+      debug : 
+        msg : "Hii,How have you been?"
