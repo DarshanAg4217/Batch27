@@ -21,6 +21,8 @@
   hosts : all
   vars :
     my_ans : "Im Good."
+  vars_files :
+    - vars.yaml
   tasks :
     - name : my first task
       debug : 
@@ -32,9 +34,17 @@
           - "{{ my_ans }}"
     - name : my third task
       debug :
-        msg : "I'm Not Good."
+        msg :
+          - "Hii,How have you been?"
+          - "I'm Not Good."
       vars :
         my_ans : "I'm Not Good."
+    
+    - name : my fourth task
+      debug :
+        msg : 
+          - "Hii,How have you been?"
+          - "{{ my_ans }}"
 
 #global variable 
 #local variable 
