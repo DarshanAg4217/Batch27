@@ -19,6 +19,8 @@
 
 - name : my first playbook
   hosts : all
+  vars :
+    my_ans : "Im Good."
   tasks :
     - name : my first task
       debug : 
@@ -26,3 +28,8 @@
     - name : my second task
       debug : 
         msg : "Hii,How have you been?"
+        msg : "{{ my_ans }}"
+
+
+#global variable 
+#local variable 
