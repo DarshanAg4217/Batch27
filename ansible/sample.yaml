@@ -16,7 +16,7 @@
 #     - item2
 #     - item3
 
-
+---
 - name : my first playbook
   hosts : all
   vars :
@@ -27,9 +27,14 @@
         msg : "hello I'm Ansible"
     - name : my second task
       debug : 
-        msg : "Hii,How have you been?"
-        msg : "{{ my_ans }}"
-
+        msg :
+          - "Hii,How have you been?"
+          - "{{ my_ans }}"
+    - name : my third task
+      debug :
+        msg : "I'm Not Good."
+      vars :
+        my_ans : "I'm Not Good."
 
 #global variable 
 #local variable 
